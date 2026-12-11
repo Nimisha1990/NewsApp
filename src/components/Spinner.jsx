@@ -1,5 +1,5 @@
 import React, { Component } from 'react'
-import loading from './loading.gif'
+import loading from './Loading.gif'
 
 class Spinner extends Component {
   render() {
