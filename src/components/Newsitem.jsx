@@ -1,12 +1,9 @@
-import React, { Component } from 'react'
+import React from 'react'
 
-export class Newsitem extends Component {
-  constructor() {
-    super();
-  }
-  render() {
-    let {title, description, imageUrl, newsUrl, author, date, source} = this.props;
-    return (
+const Newsitem = (props) => {
+  let {title, description, imageUrl, newsUrl, author, date, source} = props;
+   return (
+
       <div className='my-3'>
 <div className="card">
 
@@ -30,8 +27,8 @@ export class Newsitem extends Component {
     <a href ="#" className="btn btn-sm btn-dark disabled" tabIndex="-1" aria-disabled="true">By {author ? author : "Unknown"} on {new Date(date).toGMTString()}</a>
   </div>
 </div>      </div>
-    )
+   )
   }
-}
+
 
 export default Newsitem
